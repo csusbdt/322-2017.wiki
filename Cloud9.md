@@ -1,6 +1,6 @@
 ## Introduction
 
-In this course, you will create a Cloud9 workspace <s>named _cse322_</s> and use it for several assignments.  The purpose of this assignment is to get started with this process by creating a Cloud9 workspace and sharing it with the instructor.
+In this course, you will create a Cloud9 workspace and use it for several assignments.  The purpose of this assignment is to get started with this process by creating a Cloud9 workspace and sharing it with the instructor.
 
 ## Video
 
@@ -8,9 +8,11 @@ I created [a video to show how to do this assignment](https://youtu.be/o8tCbaGg-
 
 ## Instructions
 
-Your instructor will use your email to send you an invitation to join the _cse322_ team on Cloud9.  When you receive this email, follow the link to create a free [Cloud9](http://c9.io/) account.  Then do the following.
+I am going to email each student in the class an invitation to join a Cloud9 team named cse322.  If you already have a Cloud 9 account, then ignore these email invitations and don't try to join team cse322.  If you don't have a Cloud9 account, then either create one on your own or use the invitation link I send you to establish an account.  If you create an account through my invite, then you will not have to enter a credit card.
 
-* Create a new workspace within the csusb team with these options:
+After creating an account, then do the following.
+
+* Create a new workspace with these options:
    * Workspace name: cse322
    * Template: Blank
    * Access: Public
@@ -18,7 +20,7 @@ Your instructor will use your email to send you an invitation to join the _cse32
 * Click _Share_ in the top right corner.
 * Under the _Invite People_ box, invite _csusbdt_ with _RW_ access.
 
-You will do all your work in this workspace for the remainder of the course.
+Make sure you give the instructor read-write privileges; they can not verify your work without receiving these permissions.
 
 Create a file named _index.html_ in the workspace.  Add some HTML content to the file. Make sure you save the file when you are done.
 
@@ -35,8 +37,6 @@ echo $C9_HOSTNAME
 ~~~
 
 Copy the url and use in a new browser tab to visit your website.  Verify that you can view the Web page you created (index.html).
-
-Share your workspace with the course instructor so they can evaluate your work throughout the course.  See the course syllabus to obtain the instructor's Cloud9 id.  Make sure you give the instructor read-write privileges; they can not verify your work without receiving these permissions.
 
 ## Submission
 
