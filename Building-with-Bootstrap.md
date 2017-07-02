@@ -22,7 +22,8 @@ Include your name in the email and the text _Assignment 5_ in the subject line y
 
 For full credit on this assignment, your Codecademy badge page should include a badge for completing the lesson _Building with Bootstrap_ and your Cloud9 site should illustrate the following material covered.
 
-* 
-
+* layout with Bootstrap's grid system
+* header element
+* nav element
 
 You should store the files for this assignment in a folder named _A5_.
