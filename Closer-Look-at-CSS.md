@@ -1,6 +1,6 @@
 ## Overview
 
-In this assignment, you will complete the second lesson within the [Make a Website](https://www.codecademy.com/en/courses/make-a-website) course on Codecademy
+In this assignment, you will complete the second lesson within the [Make a Website](https://www.codecademy.com/en/courses/make-a-website) course on Codecademy (A Closer Look at CSS)
 and you will create a website in your Cloud9 workspace to illustrate what you have learned.
 
 ## Instructions
