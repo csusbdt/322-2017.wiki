@@ -7,7 +7,7 @@ and you will create a website in your Cloud9 workspace to illustrate what you ha
 
 Complete the free (non-pro) components from the lesson _Boundaries and Space_ of the [Make a Website course](https://www.codecademy.com/en/courses/make-a-website).
 
-Apply what you've learned in this assignment by creating Web pages in your Cloud9 workspace.  Put these pages inside a folder named _A4_.  Use the following references to help you do this.
+Apply what you've learned in this assignment by creating Web pages in your Cloud9 workspace.  Put these pages inside a folder named _A4_.
 
 Keep your CSS in an external stylesheet.
 
