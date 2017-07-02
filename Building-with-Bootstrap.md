@@ -18,16 +18,11 @@ After you complete the above lessons, email the instructor the following 2 links
 * a link to your Cloud9 workspace
 * a link to the Codecademy page that shows the badges you have earned
 
-Include your name in the email and the text _Assignment 4_ in the subject line your email.
+Include your name in the email and the text _Assignment 5_ in the subject line your email.
 
-For full credit on this assignment, your Codecademy badge page should include a badge for completing the lesson _Boundaries and Space_ and your Cloud9 site should illustrate the following material covered.
+For full credit on this assignment, your Codecademy badge page should include a badge for completing the lesson _Building with Bootstrap_ and your Cloud9 site should illustrate the following material covered.
 
-* borders
-* margin
-* padding
-* display: inline
-* float: right
-* display: flex
-* position: relative and top, left, right and bottom
+* 
 
-You should store the files for this assignment in a folder named _A4_.
+
+You should store the files for this assignment in a folder named _A5_.
