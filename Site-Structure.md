@@ -17,9 +17,18 @@ Apply what you've learned in this assignment by creating Web pages in your Cloud
 
 After you complete the above lessons, email the instructor the following 2 links:
 
-* A link to your Cloud9 workspace.
-* A link to the Codecademy page that shows the badges you have earned. [Here is mine](https://www.codecademy.com/users/csusbdt/achievements)
+* a link to your Cloud9 workspace
+* a link to the Codecademy page that shows the badges you have earned
 
-. Include your name in the email and the text _HTML Assignment_ in the subject line your email.
+Here is [my Codecademy badge page](https://www.codecademy.com/users/csusbdt/achievements).
 
-For full credit on this assignment, your site should contain material covered in the Codecademy tutorial, including the use of CSS and Bootstrap.
+Include your name in the email and the text _Assignment 2_ in the subject line your email.
+
+For full credit on this assignment, your Codecademy badge page should include a badge for completing the Site Structure lesson and your Cloud9 site should illustrate the following material covered in the Codecademy lesson.
+
+* Anchor elements (links)
+* Image elements
+* Video elements
+* Unordered lists
+* External style sheets
+* Class attributes
