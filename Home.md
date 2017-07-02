@@ -2,11 +2,11 @@ __CSE 322 Web Page Programming at CSUSB in Fall 2017__
 
 | Deadline |   ID   | Points |         Deliverable         |   Notes   |
 |----------|:------:|-------:|-----------------------------|-----------|
-| Sep 25   | c9     |  20    | [[Cloud9]]                  |           |
-| Oct 1    | html   | 100    | [[Site Structure]]          |           |
-| Oct 1    | html   | 100    | [[Closer Look at CSS]]      |           |
-| Oct 1    | html   | 100    | [[Boundaries and Space]]    |           |
-| Oct 8    | css    | 100    | [[Building with Bootstrap]] |           |
+| Sep 25   | a1     |  20    | [[Cloud9]]                  |           |
+| Oct 1    | a2     | 100    | [[Site Structure]]          |           |
+| Oct 1    | a3     | 100    | [[Closer Look at CSS]]      |           |
+| Oct 1    | a4     | 100    | [[Boundaries and Space]]    |           |
+| Oct 8    | a5     | 100    | [[Building with Bootstrap]] |           |
 | Oct 15   | dev    | 100    | [[Dev Tools]]               |           |
 | Oct 22   | sass   | 100    | [[Sass]]                    |           |
 | Oct 29   | js1    | 100    | [[Javascript 1]]            |           |
