@@ -32,3 +32,5 @@ For full credit on this assignment, your Codecademy badge page should include a 
 * Unordered lists
 * External style sheets
 * Class attributes
+
+You should store the HTML and style sheet files for this assignment in a folder named _A2_.
