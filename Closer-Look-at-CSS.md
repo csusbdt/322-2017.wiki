@@ -7,7 +7,10 @@ and you will create a website in your Cloud9 workspace to illustrate what you ha
 
 Complete the free (non-pro) components from the lesson _A Closer Look at CSS_ of the [Make a Website course](https://www.codecademy.com/en/courses/make-a-website).
 
-Apply what you've learned in this assignment by creating Web pages in your Cloud9 workspace.  Put these pages inside a folder named _A3_.
+Apply what you've learned in this assignment by creating Web pages in your Cloud9 workspace.  Put these pages inside a folder named _A3_.  Use the following references to help you do this.
+
+* [CSS3 Glossary](https://www.codecademy.com/articles/glossary-css)
+* [CSS3 Features](https://www.codecademy.com/articles/css3-features)
 
 ## Submission
 
