@@ -20,7 +20,7 @@ After you complete the above lessons, email the instructor the following 2 links
 * a link to your Cloud9 workspace
 * a link to the Codecademy page that shows the badges you have earned
 
-Here is [my Codecademy badge page](https://www.codecademy.com/users/csusbdt/achievements).
+So that you can understand better what I'm asking for, here is [my Codecademy badge page](https://www.codecademy.com/users/csusbdt/achievements).
 
 Include your name in the email and the text _Assignment 2_ in the subject line your email.
 
