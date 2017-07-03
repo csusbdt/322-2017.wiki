@@ -8,12 +8,12 @@ Create a free account on Code School and complete the [Discover DevTools course 
 
 <s>Note that the content in this course is tied to an earlier version of Chrome so you'll need to account for this.  For example, in the section on source code, the narrator mentions that _Command-S_ saves a file on Mac; this does not work -- instead, you can right click in the source panel and select to save the file from the menu that appears.  If this doesn't work, you'll need to search for another way to save the file.  In general, you'll likely need to make small adjustments throughout the tutorial.</s>
 
-Once you have finished, make your Code School profile page public so the course TA can verify that you completed the work. There is a button near the upper right hand side of the report card page that lets you set your report card to public.
+Once you have finished, make your Code School profile page public so I can verify that you completed the assignment. There is a button near the upper right hand side of the report card page that lets you set your report card to public.
 
-If we can not view your report card, you will not receive credit for this part of the assignment so make sure that you make it public.  To check that your report card is public, log out of code school and see if you can view your report card by following the link that you plan to send me.
+If I can not view your report card, you will not receive credit for this part of the assignment so make sure that you make it public.  To check that your report card is public, log out of code school and see if you can view your report card by following the link that you plan to send me.
 
 Select another desktop browser, such as Firefox, Safari or Internet Explorer and learn how to access their Web developer tools.
 
 ## Submission
 
-To complete this assignment, email the instructor a link to your public Code School report card and the name of the alternative browser you studied. Include your name in the email and the text _Dev Tools Assignment_ in the subject line your email.
+To complete this assignment, email me a link to your public Code School report card and the name of the alternative browser you studied. Include your name in the email and the text _Assignment 6_ in the subject line your email.
